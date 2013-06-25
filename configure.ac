@@ -196,6 +196,8 @@ AC_CHECK_LIB([colamd], [colamd])
 CPPFLAGS="$CPPFLAGS -I/usr/include/suitesparse"
 AC_CHECK_HEADER([amd.h])
 
+AC_CHECK_LIB([z], [gzopen])
+
 AC_CONFIG_FILES(
    [src/Makefile examples/Makefile Makefile])
 AC_OUTPUT
