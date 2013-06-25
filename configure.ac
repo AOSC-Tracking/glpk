@@ -190,6 +190,12 @@ case "${host}" in
 esac
 AC_SUBST([NOUNDEFINED])
 
+AC_CHECK_LIB([amd], [amd_1])
+AC_CHECK_LIB([colamd], [colamd])
+
+CPPFLAGS="$CPPFLAGS -I/usr/include/suitesparse"
+AC_CHECK_HEADER([amd.h])
+
 AC_CONFIG_FILES(
    [src/Makefile examples/Makefile Makefile])
 AC_OUTPUT

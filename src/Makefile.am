@@ -6,10 +6,8 @@ lib_LTLIBRARIES = libglpk.la
 
 libglpk_la_CPPFLAGS = \
 -I$(srcdir) \
--I$(srcdir)/amd \
 -I$(srcdir)/api \
 -I$(srcdir)/bflib \
--I$(srcdir)/colamd \
 -I$(srcdir)/draft \
 -I$(srcdir)/env \
 -I$(srcdir)/intopt \
@@ -27,18 +25,6 @@ libglpk_la_LDFLAGS = \
 ${NOUNDEFINED}
 
 libglpk_la_SOURCES = \
-amd/amd_1.c \
-amd/amd_2.c \
-amd/amd_aat.c \
-amd/amd_control.c \
-amd/amd_defaults.c \
-amd/amd_dump.c \
-amd/amd_info.c \
-amd/amd_order.c \
-amd/amd_post_tree.c \
-amd/amd_postorder.c \
-amd/amd_preprocess.c \
-amd/amd_valid.c \
 api/advbas.c \
 api/asnhall.c \
 api/asnlp.c \
@@ -104,7 +90,6 @@ bflib/scf.c \
 bflib/scfint.c \
 bflib/sgf.c \
 bflib/sva.c \
-colamd/colamd.c \
 draft/bfd.c \
 draft/bfx.c \
 draft/glpapi06.c \
